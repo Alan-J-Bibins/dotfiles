@@ -189,7 +189,7 @@ eval "$(atuin init zsh)"
 # Node, FNM, Pyenv, SDKMAN, etc.
 # ----------------------------------------
 
-eval "$(fnm env --use-on-cd --shell zsh)"
+# eval "$(fnm env --use-on-cd --shell zsh)"
 
 # Pyenv
 # if command -v pyenv >/dev/null 2>&1; then

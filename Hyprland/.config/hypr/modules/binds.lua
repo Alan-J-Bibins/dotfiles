@@ -9,7 +9,7 @@ local emoji = "rofimoji -a copy"
 function CloseSpecialWorkspace()
     local current = hl.get_active_special_workspace()
     if current then
-        local name = current.config_name:gsub("^special:", "")
+        local name = current.addressable_name:gsub("^special:", "")
         hl.dispatch(hl.dsp.workspace.toggle_special(name))
     end
 end
@@ -64,7 +64,7 @@ hl.bind(mainMod .. " + grave", function()
 end, {submap_universal = true})
 
 hl.bind(mainMod .. " + ALT + T", hl.dsp.group.toggle(), {submap_universal = true})
-hl.bind(mainMod .. " + ALT + L", hl.dsp.group.lock_active(), {submap_universal = true})
+hl.bind(mainMod .. " + ALT + L", hl.dsp.group.lock(), {submap_universal = true})
 
 hl.bind(mainMod .. " + Tab", function()
     hl.dispatch(hl.dsp.window.cycle_next())
