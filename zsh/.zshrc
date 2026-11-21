@@ -84,7 +84,7 @@ function y() {
 }
 
 function dls() {
-    du -shc "$@" | sort -h
+    du -h --max-depth=1 "$@" | sort -h
 }
 
 function tx-sessions() {
