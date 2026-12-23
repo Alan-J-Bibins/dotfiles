@@ -6,6 +6,13 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    match = {
+        class = "(?i)^(com.mitchellh.ghostty)$"
+    },
+    xray = true
+})
+
+hl.window_rule({
     float = true,
     match = {
         title = "^(Waypaper)$"

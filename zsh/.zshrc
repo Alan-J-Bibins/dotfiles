@@ -205,3 +205,7 @@ export PATH="$PATH:/home/alan/.turso"
 
 # Vite+ bin (https://viteplus.dev)
 . "$HOME/.vite-plus/env"
+
+# ZVM
+export PATH="${XDG_DATA_HOME:-$HOME/.local/share}/zvm/bin:$HOME/.zvm/bin:$PATH"
+eval "$(zvm env --shell zsh --use-on-cd)"

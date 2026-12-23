@@ -55,6 +55,9 @@ tmux.target = '~/.tmux/colors-tmux.conf'
 kitty.template = 'colors-kitty.conf'
 kitty.target = '~/.config/kitty/colors.conf'
 
+ghostty.template = 'colors-ghostty.ghostty'
+ghostty.target = '~/.config/ghostty/colors.ghostty'
+
 swaync.template = 'colors-gtkcss.css'
 swaync.target = '~/.config/swaync/colors.css'
 

@@ -14,6 +14,7 @@ hl.layer_rule({
 hl.layer_rule({
     animation = "slide",
     blur = true,
+    ignore_alpha = 0.1,
     match = { namespace = "rofi" },
 })
 
