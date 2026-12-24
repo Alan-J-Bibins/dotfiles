@@ -11,6 +11,10 @@ configuration {
     hover-select:               	false;
     me-select-entry:            	"MouseSecondary";
     me-accept-entry:            	"MousePrimary";
+    sort: true;
+    sorting-method: "fzf";
+    matching: "fuzzy";
+    drun-match-fields: "name,generic,exec,categories,keywords";
   timeout {
       action: "kb-cancel";
       delay:  0;
